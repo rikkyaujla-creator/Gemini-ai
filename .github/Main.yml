@@ -10,3 +10,4 @@ run: |
 sudo apt-get update
 sudo apt-get install -y ffmpeg
 pip install openai-whisper hyperframe
+pip install opencv-python moviepy gtts
