@@ -12,3 +12,4 @@ sudo apt-get install -y ffmpeg
 pip install openai-whisper hyperframe
 pip install opencv-python moviepy gtts
 ​pip install pandas numpy requests python-dotenv
+pip install scikit-image scipy
