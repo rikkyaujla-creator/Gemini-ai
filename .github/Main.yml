@@ -15,3 +15,4 @@ pip install opencv-python moviepy gtts
 pip install scikit-image scipy
 ​pip install google-genai
 ​pip install librosa matplotlib
+pip install pandas numpy requests python-dotenv scikit-image scipy pillow tqdm google-genai librosa matplotlib
