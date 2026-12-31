@@ -1,12 +1,20 @@
-name: Run Workflow
+name: Run workflow
+
 on: [push]
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
+
+      - name: Install dependencies
+        run: pip install opencv-python
+
       - name: Run script
         run: python main.py
+
+      
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
